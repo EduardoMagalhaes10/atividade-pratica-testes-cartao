@@ -20,7 +20,7 @@ function solicitarCartao(nome, idade, cpf, renda) {
       nome: nome.trim(),
       modalidade: "Não aprovado",
       limite: 0,
-      motivo: "Cliente possui inadimplência",
+      motivo: "Cliente possui inadimplência"
     };
   }
 
@@ -30,7 +30,7 @@ function solicitarCartao(nome, idade, cpf, renda) {
       nome: nome.trim(),
       modalidade: "Premium",
       limite: 10000,
-      motivo: "Solicitação aprovada",
+      motivo: "Solicitação aprovada"
     };
   }
 
@@ -40,7 +40,7 @@ function solicitarCartao(nome, idade, cpf, renda) {
       nome: nome.trim(),
       modalidade: "Padrão",
       limite: 1500,
-      motivo: "Solicitação aprovada",
+      motivo: "Solicitação aprovada"
     };
   }
 
@@ -50,7 +50,7 @@ function solicitarCartao(nome, idade, cpf, renda) {
     nome: nome.trim(),
     modalidade: "Não aprovado",
     limite: 0,
-    motivo: "Renda insuficiente",
+    motivo: "Renda insuficiente"
   };
 }
 
