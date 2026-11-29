@@ -89,10 +89,34 @@ npm test -- --coverage
 
 ## 5. Identificação do grupo
 
-No início do arquivo `tests/solicitaCartao.test.js`, cada equipe deverá informar:
+Cada equipe deverá preencher obrigatoriamente o bloco de identificação no início do arquivo `tests/solicitaCartao.test.js`.
 
-- Identificação ou número do grupo;
-- Nome completo de todos os integrantes.
+- Substitua `GRUPO XX` pelo número de identificação do grupo.
+- Informe os nomes completos de todos os integrantes da equipe.
+- Não remova o bloco de identificação nem altere os nomes das variáveis.
+
+Exemplo de preenchimento:
+
+```javascript
+// ==========================================
+// IDENTIFICAÇÃO DO GRUPO
+// ==========================================
+
+// Informe o número do grupo:
+const grupo = 'GRUPO 03'
+
+// Informe os nomes completos dos integrantes:
+const integrantes = [
+  'João da Silva',
+  'Maria Oliveira',
+  'Pedro Santos'
+]
+
+console.log(`Executando testes do ${grupo}`)
+console.log(`Integrantes: ${integrantes.join(', ')}`)
+```
+
+**Atenção:** os dados de identificação devem corresponder aos integrantes que efetivamente participaram da atividade. Todos os membros da equipe devem ser identificados.
 
 ## 6. Entrega e avaliação
 
