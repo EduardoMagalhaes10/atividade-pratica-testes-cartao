@@ -138,7 +138,6 @@ A entrega será realizada por meio do repositório GitHub disponibilizado para a
 | Testes funcionais | Todos os cenários obrigatórios contemplados |
 | Jest e Mock | Utilização correta dos recursos |
 | Cobertura | Mínimo de 90% em cada indicador |
-| StandardJS | Código sem erros de padronização |
 | Prettier | Código formatado corretamente |
 
 **Observação:** a avaliação não considerará apenas a quantidade de testes ou o percentual de cobertura, mas também a qualidade das verificações e a correta utilização dos recursos de teste automatizado.
