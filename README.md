@@ -60,11 +60,21 @@ A implementação dos testes deverá atender aos seguintes requisitos:
 
 - Utilizar **Jest** para criação e execução dos testes automatizados.
 - Utilizar **Mock** para substituir a função `consultarInadimplencia()`.
-- Configurar diferentes respostas para o Mock, contemplando clientes inadimplentes e adimplentes (dica: consultarInadimplencia.mockReturnValue(<valor_lógico>)).
+- Configurar diferentes respostas para o Mock, contemplando clientes inadimplentes e adimplentes (dica: `consultarInadimplencia.mockReturnValue(valor_logico)`).
 - Verificar os resultados por meio de asserções do Jest (`expect`).
 - Organizar os testes utilizando `describe` e `test` ou `it`.
-- Utilizar **StandardJS** para verificar a padronização do código JavaScript.
-- Utilizar **Prettier** para verificar a formatação do código.
+- Utilizar **Prettier** para verificar a formatação do código JavaScript.
+
+### Padrão de escrita do código JavaScript
+
+Todos os arquivos JavaScript deverão seguir obrigatoriamente as seguintes convenções:
+
+1. **Ponto e vírgula:** utilizar ponto e vírgula (`;`) ao final de cada instrução.
+2. **Aspas simples:** utilizar aspas simples (`' '`) para delimitar strings.
+3. **Vírgula final:** não utilizar vírgula após o último elemento de objetos, arrays ou listas de parâmetros.
+4. **Indentação:** utilizar dois espaços para cada nível de indentação.
+
+O Prettier será utilizado para verificar automaticamente o cumprimento dessas convenções.
 
 ## 4. Cobertura mínima exigida
 
