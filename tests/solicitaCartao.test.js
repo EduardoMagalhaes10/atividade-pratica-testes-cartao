@@ -3,17 +3,17 @@
 // ==========================================
 
 // Informe o número do grupo:
-const grupo = 'GRUPO XX';
+const grupo = "GRUPO XX";
 
 // Informe os nomes completos dos integrantes:
 const integrantes = [
-  'Nome completo do aluno 1',
-  'Nome completo do aluno 2',
-  'Nome completo do aluno 3'
-]
+  "Nome completo do aluno 1",
+  "Nome completo do aluno 2",
+  "Nome completo do aluno 3"
+];
 
 console.log(`Executando testes do ${grupo}`);
-console.log(`Integrantes: ${integrantes.join(', ')}`);
+console.log(`Integrantes: ${integrantes.join(", ")}`);
 
 // ==========================================
 // TESTES AUTOMATIZADOS
@@ -35,7 +35,7 @@ describe("Testes da função solicitarCartao", () => {
 
   test("deve rejeitar idade inferior a 18 anos", () => {
     expect(() =>
-      solicitarCartao("João Silva", 17, "12345678901", 5000),
+      solicitarCartao("João Silva", 17, "12345678901", 5000)
     ).toThrow("Idade inválida");
 
     expect(consultarInadimplencia).not.toHaveBeenCalled();
@@ -43,7 +43,7 @@ describe("Testes da função solicitarCartao", () => {
 
   test("deve rejeitar idade não inteira", () => {
     expect(() =>
-      solicitarCartao("João Silva", 18.5, "12345678901", 5000),
+      solicitarCartao("João Silva", 18.5, "12345678901", 5000)
     ).toThrow("Idade inválida");
 
     expect(consultarInadimplencia).not.toHaveBeenCalled();
@@ -51,7 +51,7 @@ describe("Testes da função solicitarCartao", () => {
 
   test("deve rejeitar idade em formato de texto", () => {
     expect(() =>
-      solicitarCartao("João Silva", "25", "12345678901", 5000),
+      solicitarCartao("João Silva", "25", "12345678901", 5000)
     ).toThrow("Idade inválida");
 
     expect(consultarInadimplencia).not.toHaveBeenCalled();
@@ -78,7 +78,7 @@ describe("Testes da função solicitarCartao", () => {
       nome: "Maria Souza",
       modalidade: "Não aprovado",
       limite: 0,
-      motivo: "Cliente possui inadimplência",
+      motivo: "Cliente possui inadimplência"
     });
   });
 
@@ -121,7 +121,7 @@ describe("Testes da função solicitarCartao", () => {
       "Carlos Alves",
       35,
       "12345678901",
-      4999.99,
+      4999.99
     );
 
     expect(resultado.modalidade).toBe("Padrão");
@@ -157,7 +157,7 @@ describe("Testes da função solicitarCartao", () => {
       "  Fernanda Silva  ",
       30,
       "12345678901",
-      3000,
+      3000
     );
 
     expect(resultado.nome).toBe("Fernanda Silva");
