@@ -11,7 +11,7 @@
   "devDependencies": {
     "jest": "^29.7.0",
     "prettier": "^3.4.2",
-    "standard": "^17.0.0"
+    "semistandard": "^17.0.0"
   },
   "standard": {
     "globals": [
