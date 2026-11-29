@@ -1,0 +1,30 @@
+{
+  "name": "atividade-pratica-testes-cartao",
+  "version": "1.0.0",
+  "description": "Atividade prática de testes automatizados com Jest, Mock, StandardJS e Prettier",
+  "main": "src/solicitaCartao.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "standard",
+    "format:check": "prettier --check \"src/**/*.js\" \"tests/**/*.js\""
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "jest": "^29.7.0",
+    "prettier": "^3.4.2",
+    "standard": "^17.1.2"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "src/solicitaCartao.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "statements": 90,
+        "branches": 90,
+        "functions": 90,
+        "lines": 90
+      }
+    }
+  }
+}
