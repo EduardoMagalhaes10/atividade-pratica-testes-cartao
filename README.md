@@ -140,4 +140,8 @@ A entrega será realizada por meio do repositório GitHub disponibilizado para a
 | Cobertura | Mínimo de 90% em cada indicador |
 | Prettier | Código formatado corretamente |
 
+**Data limite:** 13/12/2026, às 23h59.
+
+A entrega deverá ser realizada pelo envio do link do repositório GitHub no Moodle.
+
 **Observação:** a avaliação não considerará apenas a quantidade de testes ou o percentual de cobertura, mas também a qualidade das verificações e a correta utilização dos recursos de teste automatizado.
