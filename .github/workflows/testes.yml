@@ -1,0 +1,32 @@
+name: Avaliação dos Testes Automatizados
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Executar testes e verificar cobertura
+        run: npm test -- --coverage
+
+      - name: Verificar padronização com StandardJS
+        run: npm run lint
+
+      - name: Verificar formatação com Prettier
+        run: npm run format:check
