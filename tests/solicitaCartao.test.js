@@ -1,3 +1,4 @@
+/* global jest, describe, beforeEach, test, expect */
 // ==========================================
 // IDENTIFICAÇÃO DO GRUPO
 // ==========================================
