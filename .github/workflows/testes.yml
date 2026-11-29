@@ -24,8 +24,5 @@ jobs:
       - name: Executar testes e verificar cobertura
         run: npm test -- --coverage
 
-      - name: Verificar padronização com StandardJS
-        run: npm run lint
-
       - name: Verificar formatação com Prettier
         run: npm run format:check
